@@ -12,4 +12,4 @@ python auth_example.py
 - Secure headers
 - Error handling
 - JSON parsing
-🧪 auth_example.py
+
